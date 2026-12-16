@@ -8,7 +8,7 @@ Since the large-scale arrival of migrants in 2015, Europe's humanitarian respons
 
 * *Data analysis and visualization:* Gianna-Carina Grün, Emmy Sasipornkarn
 
-* *Fact checking:*
+* *Fact checking:* Eva Lopez
 
 * *Editing:* Gianna-Carina Grün, Milan Gagnon
 
