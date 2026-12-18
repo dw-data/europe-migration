@@ -1,4 +1,4 @@
-# As migration rules tighten, how open is Europe still?
+# From asylum rules to citizenship: How Europe has changed for migrants
 
 Since the large-scale arrival of migrants in 2015, Europe's humanitarian response seems to have given way to a growing emphasis on regaining control over migration. Where, if anywhere, does a welcoming approach to refugees still exist on the continent?
 
